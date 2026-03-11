@@ -1,4 +1,3 @@
-[crazy-boost-lp-v5.html](https://github.com/user-attachments/files/25887586/crazy-boost-lp-v5.html)
 <!DOCTYPE html>
 <html lang="ja">
 <head>
